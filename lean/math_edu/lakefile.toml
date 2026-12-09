@@ -1,0 +1,7 @@
+name = "math_edu"
+version = "0.1.0"
+
+defaultTargets = ["math_edu"]
+
+[[lean_lib]]
+name = "math_edu"
